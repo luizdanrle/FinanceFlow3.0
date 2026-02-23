@@ -1,0 +1,12 @@
+{
+  "name": "Remix: Remix: LUIZ Danrley",
+  "description": "Gestão Financeira Inteligente com Comparativo de Períodos e Mentor IA. Arquitetura Multi-tenant SaaS (Supabase/PostgreSQL) com RLS e isolamento por organização.",
+  "version": "2.0.0-architect-edition",
+  "last_checkpoint": "2024-01-27T12:00:00Z",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "env_required": [
+    "API_KEY"
+  ]
+}
